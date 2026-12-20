@@ -1,0 +1,23 @@
+# 처치 1번에 주는 점수
+points-per-kill: 1
+# 사이드바에 보여줄 순위 수
+sidebar-size: 5
+# 이벤트가 끝나면 순위별로 콘솔에서 실행할 명령어. {player} 자리에 닉네임이 들어갑니다.
+rewards:
+  1:
+    - "give {player} diamond 5"
+  2:
+    - "give {player} gold_ingot 5"
+  3:
+    - "give {player} iron_ingot 5"
+messages:
+  prefix: "&6[이벤트] &f"
+  started: "이벤트 시작! {time} 동안 점수를 모으세요."
+  stopped: "이벤트가 중지되었습니다."
+  ended: "이벤트 종료! 결과를 발표합니다."
+  rank-line: "&e{rank}위 &f{player} &7- &a{points}점"
+  no-players: "점수를 얻은 플레이어가 없습니다."
+  already-running: "이미 이벤트가 진행 중입니다."
+  not-running: "진행 중인 이벤트가 없습니다."
+  bossbar: "이벤트 남은 시간 {time}"
+  sidebar-title: "&6&l이벤트 순위"

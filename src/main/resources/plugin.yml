@@ -1,0 +1,14 @@
+name: EventKit
+version: ${version}
+main: dev.eventkit.EventKitPlugin
+api-version: '1.20'
+description: 방송·이벤트 서버용 타이머, 점수, 순위, 보상
+commands:
+  eventkit:
+    description: 이벤트 관리
+    usage: /eventkit <start|stop|add|top|reload>
+    aliases: [ek]
+    permission: eventkit.admin
+permissions:
+  eventkit.admin:
+    default: op
