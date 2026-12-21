@@ -1,4 +1,6 @@
 # 처치 1번에 주는 점수
+# 효과(타이틀, 소리, 파티클, 폭죽) 켜기/끄기
+effects: true
 points-per-kill: 1
 # 사이드바에 보여줄 순위 수
 sidebar-size: 5
@@ -21,3 +23,12 @@ messages:
   not-running: "진행 중인 이벤트가 없습니다."
   bossbar: "이벤트 남은 시간 {time}"
   sidebar-title: "&6&l이벤트 순위"
+  countdown-sub: "&7곧 이벤트가 시작됩니다"
+  go-title: "&a&l시작!"
+  go-sub: "&f{time} 동안 점수를 모으세요"
+  gain: "&a&l+{points}점 &7(현재 {total}점)"
+  loss: "&c&l-{points}점 &7(현재 {total}점)"
+  new-leader: "&e&l{player}&f님이 &61위&f로 올라섰습니다! &7({points}점)"
+  last-seconds: "&c&l종료까지 {time}초"
+  end-title: "&6&l이벤트 종료"
+  winner-sub: "&e1위 &f{player} &7- &a{points}점"

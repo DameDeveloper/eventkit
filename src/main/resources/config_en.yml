@@ -1,5 +1,7 @@
 # English messages: copy this file over config.yml and run /eventkit reload
 # Points per player kill
+# Titles, sounds, particles and fireworks on/off
+effects: true
 points-per-kill: 1
 # Number of ranks shown in the sidebar
 sidebar-size: 5
@@ -22,3 +24,12 @@ messages:
   not-running: "No event is running."
   bossbar: "Event time left {time}"
   sidebar-title: "&6&lEvent Ranking"
+  countdown-sub: "&7The event is about to start"
+  go-title: "&a&lGO!"
+  go-sub: "&fCollect points for {time}"
+  gain: "&a&l+{points} pts &7(total {total})"
+  loss: "&c&l-{points} pts &7(total {total})"
+  new-leader: "&e&l{player}&f takes &6first place&f! &7({points} pts)"
+  last-seconds: "&c&l{time}s left"
+  end-title: "&6&lEvent over"
+  winner-sub: "&e#1 &f{player} &7- &a{points} pts"
