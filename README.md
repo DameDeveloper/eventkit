@@ -21,7 +21,12 @@ gradle build   # build/libs/EventKit-1.0.0.jar
 ## 확인한 것
 - 단위 테스트: 순위 정렬(동점은 이름순), 시간 형식, 타이머 종료
 - Paper 1.21.1, 26.3, 26.4.1 서버에서 콘솔로 실행: 시작, 점수 지급, 순위, 자동 종료와 보상 명령어 실행, 중복 시작 거부, 잘못된 시간 거부, 중지
-- 실제 클라이언트로 보스바·사이드바 화면과 처치 점수는 아직 확인하지 않았습니다
+- Paper 1.21.11 서버에 봇 3명 접속 (`client-test/`, mineflayer): 보스바 남은 시간, 사이드바 순위, 처치 시 점수(+1), 관리자 점수 지급 반영, 늦게 들어온 플레이어에게도 보스바·사이드바 표시, 종료 후 보스바·사이드바 제거, 2위 보상(금괴 5개) 지급까지 확인
+
+```
+cd client-test && npm install
+node test.js <서버 폴더(paper.jar, plugins/EventKit.jar, online-mode=false)> <java 경로>
+```
 
 ## 라이선스
 MIT

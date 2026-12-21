@@ -1,0 +1,7 @@
+{
+  "name": "eventkit-client-test",
+  "private": true,
+  "description": "봇 3개로 EventKit 보스바·사이드바·처치 점수·보상을 확인",
+  "scripts": { "test": "node test.js" },
+  "dependencies": { "mineflayer": "^4.39.1" }
+}
