@@ -2,6 +2,10 @@
 
 방송·이벤트 서버용 타이머, 점수, 순위, 보상 플러그인 (Paper / Spigot / Purpur 1.20 ~ 26.4, Java 21 이상).
 
+![EventKit 플레이 화면: 보스바 타이머, 사이드바 순위, 처치 점수, 종료 후 순위 발표와 보상](media/demo.gif)
+
+*Minecraft 1.21.11 클라이언트 + Paper 서버에서 녹화. alex·steve·minji는 테스트용 봇입니다.*
+
 ## 기능
 - `/eventkit start [시간]`: 이벤트 시작. 보스바에 남은 시간, 사이드바에 실시간 순위가 뜹니다. 시간 형식: `90`, `5m`, `1m30s` (기본 5분)
 - 다른 플레이어를 처치하면 점수 (`points-per-kill`)
@@ -39,6 +43,8 @@ MIT
 ## English
 
 Event timer, points, live ranking and rewards for broadcast and event servers. Paper / Spigot / Purpur 1.20 – 26.4, Java 21+.
+
+Screenshots: [running](media/screen_running.png) · [results and rewards](media/screen_result.png) · demo GIF above (recorded on a Minecraft 1.21.11 client with a Paper server; alex, steve and minji are test bots).
 
 - `/eventkit start [time]` – start an event with a boss bar countdown and a live sidebar ranking (`90`, `5m`, `1m30s`; default 5 minutes)
 - Player kills give points (`points-per-kill`)
