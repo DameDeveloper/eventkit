@@ -13,6 +13,9 @@
 - 모든 문구는 `config.yml`에서 바꿀 수 있습니다 (`&` 색 코드)
 - 권한: `eventkit.admin` (기본 OP), 별칭 `/ek`
 
+## 다운로드
+[EventKit-1.0.1.jar](releases/EventKit-1.0.1.jar)
+
 ## 빌드
 ```
 gradle build   # build/libs/EventKit-1.0.0.jar
