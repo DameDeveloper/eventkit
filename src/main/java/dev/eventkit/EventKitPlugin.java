@@ -30,6 +30,7 @@ public final class EventKitPlugin extends JavaPlugin implements Listener, TabCom
 
     @Override public void onEnable() {
         saveDefaultConfig();
+        if (!new java.io.File(getDataFolder(), "config_en.yml").exists()) saveResource("config_en.yml", false);
         getServer().getPluginManager().registerEvents(this, this);
         getCommand("eventkit").setTabCompleter(this);
     }

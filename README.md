@@ -30,3 +30,21 @@ node test.js <서버 폴더(paper.jar, plugins/EventKit.jar, online-mode=false)>
 
 ## 라이선스
 MIT
+
+---
+
+## English
+
+Event timer, points, live ranking and rewards for broadcast and event servers. Paper / Spigot / Purpur 1.20 – 26.4, Java 21+.
+
+- `/eventkit start [time]` – start an event with a boss bar countdown and a live sidebar ranking (`90`, `5m`, `1m30s`; default 5 minutes)
+- Player kills give points (`points-per-kill`)
+- `/eventkit add <player> <points>` – give or remove points (quests, quizzes…)
+- `/eventkit top`, `/eventkit stop`, `/eventkit reload`
+- When time runs out, the ranking is announced and per-rank reward commands from `config.yml` run
+- Every message is editable. English messages: copy `plugins/EventKit/config_en.yml` over `config.yml`, then `/eventkit reload`
+- Permission `eventkit.admin` (op by default), alias `/ek`
+
+Tested with unit tests, console runs on Paper 1.21.1 / 26.3 / 26.4.1, and a 3-bot client test on Paper 1.21.11 (`client-test/`).
+
+Custom plugin commissions: Discord `gegen.dev`. AI tools were used to write this plugin.

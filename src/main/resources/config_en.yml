@@ -1,0 +1,24 @@
+# English messages: copy this file over config.yml and run /eventkit reload
+# Points per player kill
+points-per-kill: 1
+# Number of ranks shown in the sidebar
+sidebar-size: 5
+# Console commands run for each rank when the event ends. {player} is replaced by the name.
+rewards:
+  1:
+    - "give {player} diamond 5"
+  2:
+    - "give {player} gold_ingot 5"
+  3:
+    - "give {player} iron_ingot 5"
+messages:
+  prefix: "&6[Event] &f"
+  started: "Event started! Collect points for {time}."
+  stopped: "The event was stopped."
+  ended: "Event over! Here are the results."
+  rank-line: "&e#{rank} &f{player} &7- &a{points} pts"
+  no-players: "No player scored any points."
+  already-running: "An event is already running."
+  not-running: "No event is running."
+  bossbar: "Event time left {time}"
+  sidebar-title: "&6&lEvent Ranking"
